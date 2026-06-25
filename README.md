@@ -36,6 +36,6 @@ Projet d’analyse de données portant sur les **transactions bancaires** afin d
 
 ---
 
-**Auteur** : Augustin MI  
+**Auteur** : CHARLEMAGNE14
 **Date** : Février 2026  
 **Domaine** : Analyse Bancaire • Excel • Business Intelligence
